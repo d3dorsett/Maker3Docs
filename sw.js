@@ -1,4 +1,4 @@
-const CACHE = 'maker3docs-v1.31';
+const CACHE = 'maker3docs-v1.32';
 const SHELL = ['./index.html','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(url => new Request(url,{cache:'reload'})))));
